@@ -1,0 +1,800 @@
+{
+  "data": {
+    "rows_m1": 60064,
+    "start": "2026-06-01 18:11:00+00:00",
+    "end": "2026-07-31 18:10:00+00:00",
+    "source": "OANDA practice API XAU_USD mid + bid/ask candles"
+  },
+  "timeframe_1m": {
+    "development": {
+      "trades": 4870,
+      "net": -34015.14998547601,
+      "win_rate": 0.3268993839835729,
+      "profit_factor": 0.6626423907498834,
+      "max_dd": 34032.273108754904,
+      "avg_trade": -6.984630387161399
+    },
+    "test": {
+      "trades": 2587,
+      "net": -14291.65144367742,
+      "win_rate": 0.32547352145342096,
+      "profit_factor": 0.6693134061949308,
+      "max_dd": 14565.004811132403,
+      "avg_trade": -5.524411072159807
+    },
+    "params": {
+      "fast": 9,
+      "slow": 21,
+      "rsi_period": 14,
+      "bb_period": 20,
+      "atr_period": 14,
+      "rsi_overbought": 70,
+      "rsi_oversold": 30,
+      "sl_mult": 1.5,
+      "tp_mult": 2.0,
+      "max_hold_bars": 15,
+      "cooldown_bars": 0,
+      "units": 10
+    }
+  },
+  "timeframe_5m": {
+    "development": {
+      "trades": 1633,
+      "net": -8237.008422270923,
+      "win_rate": 0.4304960195958359,
+      "profit_factor": 0.8223441295352003,
+      "max_dd": 8342.33416756498,
+      "avg_trade": -5.044095788285929
+    },
+    "test": {
+      "trades": 867,
+      "net": -4406.125277095593,
+      "win_rate": 0.4209919261822376,
+      "profit_factor": 0.7803817207616696,
+      "max_dd": 4413.225277095589,
+      "avg_trade": -5.082036075081422
+    },
+    "params": {
+      "fast": 9,
+      "slow": 21,
+      "rsi_period": 14,
+      "bb_period": 20,
+      "atr_period": 14,
+      "rsi_overbought": 70,
+      "rsi_oversold": 30,
+      "sl_mult": 1.5,
+      "tp_mult": 2.0,
+      "max_hold_bars": 3,
+      "cooldown_bars": 0,
+      "units": 10
+    }
+  },
+  "session_scan": {
+    "timeframe": 5,
+    "development_by_hour": [
+      {
+        "hour_utc": 0,
+        "trades": 86,
+        "net": -541.1800212179651,
+        "win_rate": 0.3953488372093023,
+        "profit_factor": 0.8342229494911227,
+        "max_dd": 830.2466613620572,
+        "avg_trade": -6.292790944394943
+      },
+      {
+        "hour_utc": 1,
+        "trades": 82,
+        "net": -862.74322462084,
+        "win_rate": 0.4146341463414634,
+        "profit_factor": 0.748166126632831,
+        "max_dd": 1168.029382036616,
+        "avg_trade": -10.521258836839513
+      },
+      {
+        "hour_utc": 2,
+        "trades": 69,
+        "net": 146.94531991483927,
+        "win_rate": 0.5072463768115942,
+        "profit_factor": 1.0975717536401592,
+        "max_dd": 286.8814099326346,
+        "avg_trade": 2.129642317606366
+      },
+      {
+        "hour_utc": 3,
+        "trades": 69,
+        "net": -1060.7469182239993,
+        "win_rate": 0.4057971014492754,
+        "profit_factor": 0.4413183081823541,
+        "max_dd": 1183.746918224001,
+        "avg_trade": -15.3731437423768
+      },
+      {
+        "hour_utc": 4,
+        "trades": 73,
+        "net": -586.066551713634,
+        "win_rate": 0.410958904109589,
+        "profit_factor": 0.6867304263137863,
+        "max_dd": 740.3834136256637,
+        "avg_trade": -8.028308927584028
+      },
+      {
+        "hour_utc": 5,
+        "trades": 80,
+        "net": -1048.2268383689006,
+        "win_rate": 0.3625,
+        "profit_factor": 0.5840623213508052,
+        "max_dd": 1446.1541211674785,
+        "avg_trade": -13.102835479611258
+      },
+      {
+        "hour_utc": 6,
+        "trades": 74,
+        "net": -222.33720527282912,
+        "win_rate": 0.44594594594594594,
+        "profit_factor": 0.8851665302739753,
+        "max_dd": 760.8657554815045,
+        "avg_trade": -3.0045568280112045
+      },
+      {
+        "hour_utc": 7,
+        "trades": 84,
+        "net": -116.28186527264006,
+        "win_rate": 0.44047619047619047,
+        "profit_factor": 0.9391000409661547,
+        "max_dd": 689.0808547764073,
+        "avg_trade": -1.3843079199123818
+      },
+      {
+        "hour_utc": 8,
+        "trades": 79,
+        "net": 122.66297803414545,
+        "win_rate": 0.5189873417721519,
+        "profit_factor": 1.0701263258542228,
+        "max_dd": 394.1997579373765,
+        "avg_trade": 1.5526959244828538
+      },
+      {
+        "hour_utc": 9,
+        "trades": 75,
+        "net": -805.0467366355042,
+        "win_rate": 0.37333333333333335,
+        "profit_factor": 0.5903533203368476,
+        "max_dd": 920.0535398487909,
+        "avg_trade": -10.733956488473389
+      },
+      {
+        "hour_utc": 10,
+        "trades": 79,
+        "net": -210.89447377522447,
+        "win_rate": 0.5443037974683544,
+        "profit_factor": 0.8577081793138782,
+        "max_dd": 450.29818002673437,
+        "avg_trade": -2.6695503009522086
+      },
+      {
+        "hour_utc": 11,
+        "trades": 79,
+        "net": -221.85366558587248,
+        "win_rate": 0.4430379746835443,
+        "profit_factor": 0.8971937651607418,
+        "max_dd": 556.2961651479054,
+        "avg_trade": -2.8082742479224363
+      },
+      {
+        "hour_utc": 12,
+        "trades": 86,
+        "net": -1038.3383278356905,
+        "win_rate": 0.36046511627906974,
+        "profit_factor": 0.6659305370976493,
+        "max_dd": 1189.2236119930885,
+        "avg_trade": -12.073701486461518
+      },
+      {
+        "hour_utc": 13,
+        "trades": 76,
+        "net": -869.7148691043685,
+        "win_rate": 0.42105263157894735,
+        "profit_factor": 0.7511962323545919,
+        "max_dd": 1319.336870795455,
+        "avg_trade": -11.44361669874169
+      },
+      {
+        "hour_utc": 14,
+        "trades": 76,
+        "net": -1234.9772328085237,
+        "win_rate": 0.40789473684210525,
+        "profit_factor": 0.6448473975061365,
+        "max_dd": 1769.4620989905889,
+        "avg_trade": -16.2497004316911
+      },
+      {
+        "hour_utc": 15,
+        "trades": 77,
+        "net": 911.3056850742987,
+        "win_rate": 0.5454545454545454,
+        "profit_factor": 1.5050152208614271,
+        "max_dd": 465.6724145428461,
+        "avg_trade": 11.835138767198684
+      },
+      {
+        "hour_utc": 16,
+        "trades": 71,
+        "net": -588.0982406617159,
+        "win_rate": 0.38028169014084506,
+        "profit_factor": 0.738980757166472,
+        "max_dd": 831.5280734012822,
+        "avg_trade": -8.283073812136843
+      },
+      {
+        "hour_utc": 17,
+        "trades": 66,
+        "net": -406.2169024518744,
+        "win_rate": 0.4090909090909091,
+        "profit_factor": 0.7445643870984455,
+        "max_dd": 463.21690245187256,
+        "avg_trade": -6.154801552301127
+      },
+      {
+        "hour_utc": 18,
+        "trades": 75,
+        "net": 1544.6377952442708,
+        "win_rate": 0.5866666666666667,
+        "profit_factor": 2.3223911552156777,
+        "max_dd": 255.5600422052703,
+        "avg_trade": 20.595170603256943
+      },
+      {
+        "hour_utc": 19,
+        "trades": 68,
+        "net": 93.80067864335615,
+        "win_rate": 0.4264705882352941,
+        "profit_factor": 1.062427157442701,
+        "max_dd": 429.3803504421703,
+        "avg_trade": 1.3794217447552375
+      },
+      {
+        "hour_utc": 20,
+        "trades": 63,
+        "net": -85.98152121340718,
+        "win_rate": 0.5238095238095238,
+        "profit_factor": 0.9150421281731086,
+        "max_dd": 325.2618417247959,
+        "avg_trade": -1.364786051006463
+      },
+      {
+        "hour_utc": 21,
+        "trades": 0,
+        "net": 0,
+        "win_rate": 0,
+        "profit_factor": 0,
+        "max_dd": 0,
+        "avg_trade": 0
+      },
+      {
+        "hour_utc": 22,
+        "trades": 79,
+        "net": -768.4589266419016,
+        "win_rate": 0.2911392405063291,
+        "profit_factor": 0.6036716669151926,
+        "max_dd": 768.4589266419016,
+        "avg_trade": -9.727328185340527
+      },
+      {
+        "hour_utc": 23,
+        "trades": 83,
+        "net": -7.156938939638167,
+        "win_rate": 0.42168674698795183,
+        "profit_factor": 0.9966003415339789,
+        "max_dd": 654.9916762888142,
+        "avg_trade": -0.08622817999564056
+      }
+    ],
+    "selected_hours_utc": [
+      2,
+      8,
+      15,
+      18,
+      19,
+      21
+    ],
+    "test_selected_hours": {
+      "trades": 204,
+      "net": -189.19982927022374,
+      "win_rate": 0.47549019607843135,
+      "profit_factor": 0.9543120969131925,
+      "max_dd": 1011.7429586057006,
+      "avg_trade": -0.9274501434814889
+    }
+  },
+  "optimization": {
+    "timeframe": 5,
+    "development_selected_hours": [
+      2,
+      8,
+      15,
+      18,
+      19,
+      21
+    ],
+    "development_top20": [
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 2.5,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 315,
+        "net": 3506.4080922754147,
+        "win_rate": 0.5301587301587302,
+        "profit_factor": 1.5487112848717068,
+        "max_dd": 729.3837981691195,
+        "avg_trade": 11.131454261191793
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 2.5,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 308,
+        "net": 3388.711539591777,
+        "win_rate": 0.5227272727272727,
+        "profit_factor": 1.5503519883173622,
+        "max_dd": 837.8837981691004,
+        "avg_trade": 11.002310193479795
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.5,
+          "tp_mult": 3.75,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 311,
+        "net": 3242.5973454862833,
+        "win_rate": 0.5305466237942122,
+        "profit_factor": 1.5085537516206562,
+        "max_dd": 802.7959583442453,
+        "avg_trade": 10.42635802407165
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 3.0,
+          "tp_mult": 6.0,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 310,
+        "net": 3231.091099612049,
+        "win_rate": 0.5290322580645161,
+        "profit_factor": 1.506259746978892,
+        "max_dd": 751.5676199489326,
+        "avg_trade": 10.422874514877579
+      },
+      {
+        "params": {
+          "fast": 5,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 2.5,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 303,
+        "net": 3219.1716009203355,
+        "win_rate": 0.5379537953795379,
+        "profit_factor": 1.5031892984846507,
+        "max_dd": 614.6196959677945,
+        "avg_trade": 10.624328715908698
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 3.0,
+          "tp_mult": 3.75,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 310,
+        "net": 3211.0333314816808,
+        "win_rate": 0.5290322580645161,
+        "profit_factor": 1.5031170189326726,
+        "max_dd": 834.0442779144314,
+        "avg_trade": 10.35817203703768
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.5,
+          "tp_mult": 3.125,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 311,
+        "net": 3203.3954418507983,
+        "win_rate": 0.5305466237942122,
+        "profit_factor": 1.502405509011302,
+        "max_dd": 825.7061411124369,
+        "avg_trade": 10.300306886980058
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.5,
+          "tp_mult": 5.0,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 311,
+        "net": 3182.660048316534,
+        "win_rate": 0.5305466237942122,
+        "profit_factor": 1.4991534671912283,
+        "max_dd": 756.9755928078575,
+        "avg_trade": 10.2336335958731
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 3.0,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 314,
+        "net": 3162.2761599074556,
+        "win_rate": 0.5286624203821656,
+        "profit_factor": 1.488961732583301,
+        "max_dd": 730.3971880839526,
+        "avg_trade": 10.070943184418649
+      },
+      {
+        "params": {
+          "fast": 5,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 3.0,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 302,
+        "net": 3115.1298274771307,
+        "win_rate": 0.5397350993377483,
+        "profit_factor": 1.4945962408346791,
+        "max_dd": 628.2472217188206,
+        "avg_trade": 10.314999428732222
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 3.0,
+          "tp_mult": 4.5,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 310,
+        "net": 3111.0985016618815,
+        "win_rate": 0.5290322580645161,
+        "profit_factor": 1.4874588464766174,
+        "max_dd": 806.552058592597,
+        "avg_trade": 10.035801618264134
+      },
+      {
+        "params": {
+          "fast": 5,
+          "slow": 30,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 2.5,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 296,
+        "net": 3049.5994236746947,
+        "win_rate": 0.5236486486486487,
+        "profit_factor": 1.5058137755722873,
+        "max_dd": 666.1196959678,
+        "avg_trade": 10.302700755657753
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 3.0,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 307,
+        "net": 3026.6894095023554,
+        "win_rate": 0.5211726384364821,
+        "profit_factor": 1.4854804273448765,
+        "max_dd": 826.7285764524331,
+        "avg_trade": 9.858923157988128
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.0,
+          "tp_mult": 4.0,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 314,
+        "net": 3011.251737963289,
+        "win_rate": 0.5286624203821656,
+        "profit_factor": 1.4656098305728287,
+        "max_dd": 693.7408956548416,
+        "avg_trade": 9.589973687781175
+      },
+      {
+        "params": {
+          "fast": 5,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.5,
+          "tp_mult": 3.75,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 301,
+        "net": 2998.5382822840575,
+        "win_rate": 0.5382059800664452,
+        "profit_factor": 1.4697860400361247,
+        "max_dd": 586.7999999999483,
+        "avg_trade": 9.96192120360152
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 18,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 1.5,
+          "tp_mult": 2.25,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 321,
+        "net": 2994.7115216467637,
+        "win_rate": 0.5171339563862928,
+        "profit_factor": 1.425793788131225,
+        "max_dd": 771.3233126229989,
+        "avg_trade": 9.329319382077145
+      },
+      {
+        "params": {
+          "fast": 9,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.5,
+          "tp_mult": 3.75,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 305,
+        "net": 2958.255886815441,
+        "win_rate": 0.521311475409836,
+        "profit_factor": 1.476772259135327,
+        "max_dd": 894.8959583442274,
+        "avg_trade": 9.699199628903086
+      },
+      {
+        "params": {
+          "fast": 5,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 3.0,
+          "tp_mult": 3.75,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 300,
+        "net": 2951.9668208843677,
+        "win_rate": 0.5366666666666666,
+        "profit_factor": 1.4592252433983328,
+        "max_dd": 586.7999999999483,
+        "avg_trade": 9.839889402947893
+      },
+      {
+        "params": {
+          "fast": 5,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 2.5,
+          "tp_mult": 3.125,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 301,
+        "net": 2944.9363786485674,
+        "win_rate": 0.5382059800664452,
+        "profit_factor": 1.4613881395670556,
+        "max_dd": 586.7999999999483,
+        "avg_trade": 9.783841789530124
+      },
+      {
+        "params": {
+          "fast": 5,
+          "slow": 21,
+          "rsi_period": 14,
+          "bb_period": 20,
+          "atr_period": 14,
+          "rsi_overbought": 70,
+          "rsi_oversold": 30,
+          "sl_mult": 3.0,
+          "tp_mult": 6.0,
+          "max_hold_bars": 3,
+          "cooldown_bars": 1,
+          "units": 10
+        },
+        "trades": 299,
+        "net": 2931.424589014723,
+        "win_rate": 0.5351170568561873,
+        "profit_factor": 1.456029573527133,
+        "max_dd": 586.7999999999483,
+        "avg_trade": 9.804095615433857
+      }
+    ],
+    "frozen_best": {
+      "params": {
+        "fast": 9,
+        "slow": 18,
+        "rsi_period": 14,
+        "bb_period": 20,
+        "atr_period": 14,
+        "rsi_overbought": 70,
+        "rsi_oversold": 30,
+        "sl_mult": 2.0,
+        "tp_mult": 2.5,
+        "max_hold_bars": 3,
+        "cooldown_bars": 1,
+        "units": 10
+      },
+      "trades": 315,
+      "net": 3506.4080922754147,
+      "win_rate": 0.5301587301587302,
+      "profit_factor": 1.5487112848717068,
+      "max_dd": 729.3837981691195,
+      "avg_trade": 11.131454261191793
+    },
+    "untouched_test_all_hours": {
+      "trades": 709,
+      "net": -2424.194690167624,
+      "win_rate": 0.42595204513399154,
+      "profit_factor": 0.85072044044444,
+      "max_dd": 3337.2132237298592,
+      "avg_trade": -3.4191744572180873
+    },
+    "untouched_test_selected_hours": {
+      "trades": 172,
+      "net": 322.5137188050667,
+      "win_rate": 0.47093023255813954,
+      "profit_factor": 1.0940889670666474,
+      "max_dd": 547.4973083844043,
+      "avg_trade": 1.8750797604945737
+    }
+  }
+}

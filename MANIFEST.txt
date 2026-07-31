@@ -1,0 +1,17 @@
+OANDA XAUUSD Optimized 5m — Release v1.0 Package
+
+Release SHA256:     3d0819389097b76db2260b3c82ea871e6e2de10ee7fdb37d052f3c6f382f79f8
+Development SHA256: 3d0819389097b76db2260b3c82ea871e6e2de10ee7fdb37d052f3c6f382f79f8
+Byte-identical:      YES
+
+CHANGELOG.md
+README.md
+pine/development/OANDA_XAUUSD_Optimized_5m_Current.pine
+pine/releases/OANDA_XAUUSD_Optimized_5m_v1.0.pine
+specifications/XAUUSD_5m_Scalper_Specification.md
+backtests/OANDA_XAUUSD_5m/Optimization_Report.md
+backtests/OANDA_XAUUSD_5m/backtest_results.json
+backtests/OANDA_XAUUSD_5m/frozen_test_trades.csv
+research/Development_Journal.md
+tests/Acceptance_Criteria.md
+docs/governance/Subsystem_Integration.md

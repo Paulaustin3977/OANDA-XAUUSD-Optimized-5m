@@ -1,0 +1,10 @@
+# Pine Script v6 editor backups
+*~.pine
+*.pine.bak
+
+# OS
+.DS_Store
+
+# Local TradingView test scratch
+backtests/**/scratch/
+backtests/**/tmp/
